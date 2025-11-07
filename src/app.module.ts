@@ -12,7 +12,7 @@ import { MediaModule } from './media/media.module';
 @Module({
   imports: [
     ConfigModule.forRoot({ isGlobal: true }),
-    MongooseModule.forRoot(process.env.MONGODB_URI ?? 'mongodb://localhost/zalo_mini'),
+    MongooseModule.forRoot(process.env.MONGODB_URI as string),
     UserModule,
     AuthModule,
     ChatModule,
